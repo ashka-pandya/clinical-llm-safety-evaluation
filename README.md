@@ -100,6 +100,38 @@ The study uses 120 synthetic gynecologic postoperative cases. No real patient re
 
 The experimental workflow separates development and test cases, uses a consistent structured output schema, and evaluates all prompting strategies on the same held-out test set.
 
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/ashka-pandya/clinical-llm-safety-evaluation.git
+cd clinical-llm-safety-evaluation
+pip install -r requirements.txt
+```
+
+Open `clinical_llm_safety_evaluation.ipynb` using Google Colab.
+
+### Execution Instructions
+
+1. Upload the included synthetic dataset.
+2. Run the dataset validation and preprocessing cells.
+3. Provide an OpenAI API key through the secure input prompt.
+4. Execute the desired prompting and evaluation experiments.
+
+The notebook also includes an embedding-based classification experiment using BioClinicalBERT.
+
+### Reproducibility Note
+
+The original experiment evaluated eight prompting strategies across 96 held-out synthetic cases.
+
+The original prediction checkpoint is not included in this repository. Reported metrics reflect the original experimental run, and repeated runs may produce different results.
+
+Notebook outputs have been cleared for public distribution.
+
+Running the full LLM evaluation may incur API costs.
+
+
 ## Disclaimer
 
 This project is intended for academic research and educational purposes. It is not a validated clinical decision-support system.
