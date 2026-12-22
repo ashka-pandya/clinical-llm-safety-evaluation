@@ -1,0 +1,10 @@
+openai
+transformers
+accelerate
+torch
+scikit-learn
+pandas
+numpy
+matplotlib
+tqdm
+jupyter
